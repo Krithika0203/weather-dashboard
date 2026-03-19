@@ -46,7 +46,3 @@ Search for any city and instantly get:
 - 4 live stat cards (humidity, wind, UV, pressure)
 - 7-day forecast grid
 - Sun schedule
-
-## 📄 License
-
-MIT — free to use and modify!
